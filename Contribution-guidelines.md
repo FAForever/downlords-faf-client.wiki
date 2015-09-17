@@ -15,9 +15,9 @@ While quick and dirty implementations may save time in the short run, they will 
   * Use `TODO` for code that works, but needs to be improved
 
 # Adding features
-* Always create a new branch for new features
-* Name the branch `00-issue-title` where `00` is the issue ID
-* Always include the issue ID in a commit comment, e. g. `#92 implemented UI`
+1. Make sure there is an issue on github and assign it to yourself
+1. Create a new branch the feature, based on latest `master`. Name it `00-some-keywords` where `00` is the issue ID. Example: `23-auto-update`
+1. Always include the issue ID in a commit comment, e. g. `#23 implemented update task`
 
 # Definition of done (DOD)
 To be considered as "done", a feature must:
