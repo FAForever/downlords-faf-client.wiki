@@ -14,6 +14,11 @@ While quick and dirty implementations may save time in the short run, they will 
   * Use `FIXME` for code is wrong or missing
   * Use `TODO` for code that works, but needs to be improved
 
+# Adding features
+* Always create a new branch for new features
+* Name the branch `00-issue-title` where `00` is the issue ID
+* Always include the issue ID in a commit comment, e. g. `#92 implemented UI`
+
 # Definition of done (DOD)
 To be considered as "done", a feature must:
 * Have >80% test coverage (line & branch)
