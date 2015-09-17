@@ -31,8 +31,11 @@ To be considered as "done", a feature must:
 * Put interesting information in front, additional information at the end
 * Put values either in single quotes or after colons. Example: `User '{}' sent message: {}`
 
-Log to `TRACE` if it's very *low level* information that is only of interest during development.
-Log to `DEBUG` if the information is *important to understand problems*. Use for repeated things like messages from/to server.
-Log to `INFO` if an event is *interesting* (a "milestone") like `Connected to server at lobby.faforever.com:8167`. Don't use it for repeating things.
-Log to `WARN` if something *needs attention but is expected and recoverable*. Example: `Could not connect to lobby.faforever.com:8167`
-Log to `ERROR` if, and only if, something is *unexpected, unrecoverable and leads to malfunction*. Example: `Cannot read client.prefs`
+| Log level     | When to use   | When **not** to use | Example |
+| ------------- | ------------- | ------------------- | ----------------- |
+| `TRACE`   | Information that is **low level** and only of interest during development. | Any other purpose | Network traffic, `Received 512 bytes from FA` |
+| `DEBUG`    | Information that is **important to understand problems**. Use for repeateing things. | Any other purpose | `Received game info from server: GameInfo{uid=3876249, title='All welcome!!!', state=OPEN}` |
+| `INFO`    | Events that are **interesting** (a "milestone"). | For repeating things | `Connected to server at lobby.faforever.com:8167` |
+| `WARN`    | Events **need attention but is expected and recoverable** | Any other purpose | `Could not connect to lobby.faforever.com:8167` |
+| `ERROR`   | If, and only if, something is **unexpected, unrecoverable and/or leads to malfunction** | Things that are expected and recoverable | `Cannot read client.prefs` |
+
