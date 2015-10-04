@@ -4,7 +4,7 @@
 Developers spend about 25% writing code, but 75% reading it. Writing readable code saves a lot of time.
 * Keep the coding style consistent
 * Prefer longer, unambiguous names over short but ambiguous ones
-* Prefer slower but readable code over short but hard to read code
+* Prefer slower but easily readable code over short but hard to read code
 * Every character matters; If a character is superfluous, remove it, if it is missing, add it.
 
 ## Chose quality over quantity
