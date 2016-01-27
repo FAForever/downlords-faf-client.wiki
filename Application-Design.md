@@ -11,7 +11,7 @@ The application is based on the Spring Framework, this primarily includes:
 
 ## JavaFX 8
 As an UI framework, we use JavaFX 8. Due to lack of quality and compatibility, we do *not* use ControlsFX.
-UIs are defined in FXML files. To edit them, [get SceneBuilder]](http://gluonhq.com/open-source/scene-builder/)).
+UIs are defined in FXML files. To edit them, [get SceneBuilder](http://gluonhq.com/open-source/scene-builder/).
 
 ## Gradle
 We use Gradle as a build automation system. This includes dependency resolution.
