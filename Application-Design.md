@@ -10,7 +10,7 @@ The application is based on the Spring Framework, this primarily includes:
 * Caching using @Cacheable
 
 ## JavaFX 8
-As a UI framework, we use JavaFX 8. Due to lack of quality and compatibility, we do *not* use ControlsFX.
+As an UI framework, we use JavaFX 8. Due to lack of quality and compatibility, we do *not* use ControlsFX.
 UIs are defined in FXML files. To edit them, [get SceneBuilder]](http://gluonhq.com/open-source/scene-builder/)).
 
 ## Gradle
