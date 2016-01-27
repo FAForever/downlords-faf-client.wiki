@@ -6,6 +6,7 @@
 * Gradle
 * JUnit
 * Mockito
+* IntelliJ IDEA
 
 
 # General architecture
