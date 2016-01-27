@@ -15,4 +15,4 @@
 
 # Java packages
 
-Packages are divided by [feature, not layer](http://www.javapractices.com/topic/TopicAction.do?Id=205)
+Packages are divided  [by feature, not layer](http://www.javapractices.com/topic/TopicAction.do?Id=205)
