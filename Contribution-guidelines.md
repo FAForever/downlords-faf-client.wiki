@@ -11,7 +11,7 @@ Developers spend about 25% writing code, but 75% reading it. Writing readable co
 While quick and dirty implementations may save time in the short run, they will cost more in the long run.
 * "Quick and dirty" is almost never an option, there is only "clean and solid"
 * Always mark temporary or unfinished solutions using either `TODO` or `FIXME` with an explaining comment
-  * Use `FIXME` for code is wrong or missing
+  * Use `FIXME` for code that is wrong or missing
   * Use `TODO` for code that works, but needs to be improved
 
 # Adding features
