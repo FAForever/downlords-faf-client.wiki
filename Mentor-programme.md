@@ -5,7 +5,7 @@ Hi and thank you for your interest in my project/mentoring :-) Since I got a lot
 We use [Slack](https://slack.com/) for communication, please set up an account if you don't already have one, and join this channel: https://downlordsfriends.slack.com/archives/downlords-faf-client
 (Send me an email to info@micheljung.ch so I can invite you to this channel)
 
-# Code Repository & issue tracker
+# Code Repository & Issue Tracker
 
 We use Github as code repository as well as issue tracker, so you need to have a Github account as well.
 
