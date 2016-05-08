@@ -7,7 +7,7 @@ Developers spend about 25% writing code, but 75% reading it. Writing readable co
 * Prefer slower but easily readable code over short/fast but hard to read code (if it doesn't noticeable affect performance)
 * Even small things matter; If a space character is superfluous, remove it, if it is missing, add it.
 
-## Chose quality over quantity
+## Choose quality over quantity
 While quick and dirty implementations may save time in the short run, they will cost more in the long run.
 * "Quick and dirty" is almost never an option, there is only "clean and solid"
 * Always mark temporary or unfinished solutions using either `TODO` or `FIXME` with an explaining comment
