@@ -2,8 +2,8 @@ Hi and thank you for your interest in my project/mentoring :-) Since I got a lot
 
 # Communication
 
-We use [Slack](https://slack.com/) for communication, please set up an account if you don't already have one, and join this channel: https://downlordsfriends.slack.com/archives/downlords-faf-client
-(Send me an email to info@micheljung.ch so I can invite you to this channel)
+We use [Slack](https://slack.com/) for communication, please set up an account if you don't already have one, and join this channel by registering [here](https://salty-fjord-26094.herokuapp.com)
+(If that doesn't work you can send me an email to info@micheljung.ch and I will invite you)
 
 # Code Repository & Issue Tracker
 
