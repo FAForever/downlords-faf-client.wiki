@@ -1,5 +1,8 @@
 # Quality has highest priority
 
+## You are not your code
+Read http://blog.codinghorror.com/the-ten-commandments-of-egoless-programming/
+
 ## Write readable code
 Developers spend about 25% writing code, but 75% reading it. Writing readable code saves a lot of time.
 * Keep the coding style consistent
