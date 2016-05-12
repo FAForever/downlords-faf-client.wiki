@@ -1,5 +1,5 @@
 # Why are there so few comments?
-Because comments smell bad: https://sourcemaking.com/refactoring/smells/comments
+Because comments are often deodorant for smelly code: https://sourcemaking.com/refactoring/smells/comments
 
 # Why are there so few JavaDocs?
 If you have an understanding of what the software is about and what patterns and frameworks are used, a class' responsibility very often becomes clear by its name alone - no JavaDoc needed.
