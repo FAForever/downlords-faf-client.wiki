@@ -15,7 +15,7 @@ I used to be an Eclipse fan, but I then realized that IntelliJ is much better. I
 
 # Getting started
 
-Check out my [YouTube playlist](https://www.youtube.com/watch?v=utfdOCpNEkQ&list=PLJw66dNaSqHVxo5tK45CqLbH1ePiDBKz5) (playlist will grow in future) that guides you all the way, from setting up your development environment until how the software works.
+Check out my [YouTube playlist](https://www.youtube.com/watch?v=utfdOCpNEkQ&list=PLJw66dNaSqHVxo5tK45CqLbH1ePiDBKz5) (playlist still growing) that guides you all the way, from setting up your development environment until how the software works.
 
 # Next steps
 
