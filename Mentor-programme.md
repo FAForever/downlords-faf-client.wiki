@@ -11,8 +11,12 @@ We use Github as code repository as well as issue tracker, so you need to have a
 
 # IDE to use
 
-I used to be an Eclipse fan, but I then realized that IntelliJ is much better. If you want to contribute, you'll have to use/learn [IntelliJ](https://www.jetbrains.com/idea/download/#section=windows) as well - it's worth the switch! (I'll help with that, too)
+I used to be an Eclipse fan, but I then realized that IntelliJ is much better. If you want to contribute, you'll have to use/learn [IntelliJ](https://www.jetbrains.com/idea/download/#section=windows) as well - I promise it's worth the switch! (I'll help with that, too)
 
-# Next step
+# Getting started
+
+Check out my [YouTube playlist](https://www.youtube.com/watch?v=utfdOCpNEkQ&list=PLJw66dNaSqHVxo5tK45CqLbH1ePiDBKz5) that walks you through the client (playlist is still under construction)
+
+# Next steps
 
 Have a look at https://github.com/micheljung/downlords-faf-client/wiki/Application-Design and say hello in the Slack channel!
