@@ -13,7 +13,7 @@ We use Github as code repository as well as issue tracker, so you need to have a
 
 I used to be an Eclipse fan, but I then realized that IntelliJ is much better. If you want to contribute, you'll have to use/learn [IntelliJ](https://www.jetbrains.com/idea/download/#section=windows) as well - I promise it's worth the switch! (I'll help with that, too)
 
-# Other tools needed:
+# Other tools needed
 
 * http://gluonhq.com/open-source/scene-builder/
 
