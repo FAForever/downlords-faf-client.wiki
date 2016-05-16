@@ -18,8 +18,13 @@ I used to be an Eclipse fan, but I then realized that IntelliJ is much better. I
 Check out my [YouTube playlist](https://www.youtube.com/watch?v=utfdOCpNEkQ&list=PLJw66dNaSqHVxo5tK45CqLbH1ePiDBKz5) (playlist still growing) that guides you all the way, from setting up your development environment until how the software works.
 
 Videos for the future:
-* How to use [SceneBuilder](http://gluonhq.com/open-source/scene-builder/) from IntelliJ
+* How to use [SceneBuilder](http://gluonhq.com/open-source/scene-builder/) from IntelliJ (including CSS and i18n)
 * How to create a feature branch in IntelliJ
+* Internationalization
+* Coding style
+ * Member visibility
+ * Variable names
+* Writing unit tests with JUnit and Mockito
 
 # Next steps
 
