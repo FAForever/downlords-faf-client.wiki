@@ -20,6 +20,7 @@ Check out my [YouTube playlist](https://www.youtube.com/watch?v=utfdOCpNEkQ&list
 Videos for the future:
 * How to use [SceneBuilder](http://gluonhq.com/open-source/scene-builder/) from IntelliJ (including CSS and i18n)
 * How to create a feature branch in IntelliJ
+* Spring Framework
 * Internationalization
 * Coding style
  * Member visibility
