@@ -11,7 +11,7 @@ We use Github as code repository as well as issue tracker, so you need to have a
 
 # IDE to use
 
-I used to be an Eclipse fan for years, but I then learn how much better IntelliJ is. If you want to contribute, you'll have to use/learn [IntelliJ](https://www.jetbrains.com/idea/download/#section=windows) as well - I promise it's worth the switch! (I'll help with that, too)
+I used to be an Eclipse fan for years, but then I learned how much better IntelliJ is. If you want to contribute, you'll have to use/learn [IntelliJ](https://www.jetbrains.com/idea/download/#section=windows) as well - I promise it's worth the switch! (I'll help with that, too)
 
 # Getting started
 
