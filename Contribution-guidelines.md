@@ -10,6 +10,9 @@ Developers spend about 25% writing code, but 75% reading it. Writing readable co
 * Prefer slower but easily readable code over short/fast but hard to read code (if it doesn't noticeable affect performance)
 * Even small things matter; If a character (e.g. whitespace) is superfluous, remove it, if it is missing, add it.
 
+## Avoid JavaDoc and comments
+Yes, I said *avoid* them. Despite what is commonly thought, [comments are practice](https://sourcemaking.com/refactoring/smells/comments). See [examples here](https://gist.github.com/micheljung/9c9800b44b6d587ffbf47b0c5b55adf5).
+
 ## Choose quality over quantity
 While quick and dirty implementations may save time in the short run, they will cost more in the long run.
 * "Quick and dirty" is almost never an option, there is only "clean and solid"
