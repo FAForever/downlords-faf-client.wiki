@@ -2,6 +2,10 @@
 
 [![Overview of Downlord's FAF Client's architecture](http://micheljung.github.io/downlords-faf-client/images/architecture.png)](http://micheljung.github.io/downlords-faf-client/images/architecture.png)
 
+# Connection overview
+
+[![Overview of FAF connections](http://i.imgur.com/LVeLvf9.png)](http://i.imgur.com/LVeLvf9.png)
+
 # Java packages
 
 Packages are divided  [by feature, not layer](http://www.javapractices.com/topic/TopicAction.do?Id=205)
