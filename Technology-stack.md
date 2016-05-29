@@ -3,8 +3,8 @@ The language level used is Java 8. We always use newest syntax and API.
 
 ## Spring Framework
 The application is based on the Spring Framework, this primarily includes:
-* Configuration using @Configuration
-* Dependency injection using @Resource
+* Configuration using @Configuration (creating objects (services etc.))
+* Dependency injection using @Resource (accessing objects (services etc.))
 * Caching using @Cacheable
 
 ## JavaFX 8
