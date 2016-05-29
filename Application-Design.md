@@ -1,6 +1,6 @@
 # General architecture
 
-[![Overview of Downlord's FAF Client's architecture](http://micheljung.github.io/downlords-faf-client/images/architecture.png)](http://faforever.github.io/downlords-faf-client/images/architecture.png)
+[![Overview of Downlord's FAF Client's architecture](http://faforever.github.io/downlords-faf-client/images/architecture.png)](http://faforever.github.io/downlords-faf-client/images/architecture.png)
 
 # Connection overview
 
