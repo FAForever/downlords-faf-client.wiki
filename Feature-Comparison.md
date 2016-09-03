@@ -105,6 +105,11 @@ Should you use my client? Decide for yourself:
 |---------|:---------------------:|:---------------:|
 | Tournaments | ✗ | ✗ |
 
+### Galactic War
+| Feature | Downlord's FAF Client | Original Client |
+|---------|:---------------------:|:---------------:|
+| Galactic War | ✗ | ✗ |
+
 ### Live Streams
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
@@ -132,5 +137,6 @@ Should you use my client? Decide for yourself:
 | Works on Mac/Linux | ✓ | ✗ |
 | Good code quality | ✓ | ✗ |
 | Easy to get running (for developers) | ✓ | ✗ |
+| Uses the new FAF API | ✓ | ✗ |
 
 If you feel that something is missing or out of date, let me know.
