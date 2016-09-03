@@ -12,13 +12,13 @@ Should you use my client? Decide for yourself:
 ### General UI Functionalities
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
-| Create account | ✗ | ✓ |
 | Log in  | ✓ | ✓ |
 | Connection status (Public/Proxy/Blocked) | ✓ | ✗ |
 | Achievements | ✓ | ✗ |
 | Achievement notifications | ✓ | ✗ |
 | Player statistics | ✓ | ✗ |
 | "Game full" notification | ✓ | ✗ |
+| Create account | ✗ | ✓ |
 
 ### Other
 | Feature | Downlord's FAF Client | Original Client |
@@ -70,12 +70,11 @@ Should you use my client? Decide for yourself:
 ### Map vault
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
-| Browse all maps | ✗ | ✓ |
-| Show newest maps | ✓ | ✗ |
-| Upload map | ✓ | ✗ |
 | Install map | ✓ | ✓ |
-| Uninstall map | ✓ | ✗ |
 | Search map | ✓ | ✓ |
+| Uninstall map | ✓ | ✗ |
+| Map "showroom" | ✓ | ✗ |
+| Upload map | ✓ | ✗ |
 | Smart search field | ✓ | ✗ |
 | Browse all maps | ✗ | ✓ |
 
@@ -84,26 +83,31 @@ Should you use my client? Decide for yourself:
 |---------|:---------------------:|:---------------:|
 | Install mod | ✓ | ✓ |
 | Uninstall mod | ✓ | ✓ |
-| Filter | ✗ | ✓ |
-| Sort | ✗ | ✓ |
 | Search | ✓ | ✓ |
 | Smart search field | ✓ | ✗ |
-| Upload mod | ✗ | ✗ |
 | Manage UI mods | ✗ | ✓ |
+| Browse all mods | ✗ | ✓ |
+| Filter | ✗ | ✓ |
+| Sort | ✗ | ✓ |
+| Upload mod | ✗ | ✗ |
 
 ### Leader boards
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
-| Divisions | ✗ | ✗ |
 | Search player | ✓ | ✓ |
 | Search rank | ✓ | ✗ |
 | Instant search | ✓ | ✗ |
 | Endless scroll | ✓ | ✗ |
+| Divisions | ✗ | ✗ |
 
 ### Tournaments
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
 | Tournaments | ✗ | ✗ |
+
+### Live Streams
+| Feature | Downlord's FAF Client | Original Client |
+|---------|:---------------------:|:---------------:|
 | Live streams | ✗ | ✓ |
 
 ### Replays
@@ -111,8 +115,8 @@ Should you use my client? Decide for yourself:
 |---------|:---------------------:|:---------------:|
 | Live replays | ✗ | ✓ |
 | Local replays | ✗ | ✓ |
-| Search local replays | ✗ | ✗ |
 | Search online replays | ✗ | ✓ |
+| Search local replays | ✗ | ✗ |
 | Advanced replay search | ✗ | ✗ |
 
 ### Technical Features
@@ -127,6 +131,6 @@ Should you use my client? Decide for yourself:
 | Download size (w/o runtime) | 11 - 66 MiB | 30 MiB |
 | Works on Mac/Linux | ✓ | ✗ |
 | Good code quality | ✓ | ✗ |
-| Easy to develop | ✓ | ✗ |
+| Easy to get running (for developers) | ✓ | ✗ |
 
-If you feel that I left out some features, tell me and I'll add them.
+If you feel that something is missing or out of date, let me know.
