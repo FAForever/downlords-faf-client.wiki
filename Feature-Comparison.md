@@ -14,18 +14,23 @@ Should you use my client? Decide for yourself:
 |---------|:---------------------:|:---------------:|
 | Log in  | ✓ | ✓ |
 | Connection status (Public/Proxy/Blocked) | ✓ | ✗ |
-| Achievements | ✓ | ✗ |
-| Achievement notifications | ✓ | ✗ |
 | Player statistics | ✓ | ✗ |
 | "Game full" notification | ✓ | ✗ |
 | Create account | ✗ | ✓ |
 
+### Achievements
+| Feature | Downlord's FAF Client | Original Client |
+|---------|:---------------------:|:---------------:|
+| Unlock achievements (implicitly supported) | (✓) | (✓) |
+| Display locked/unlocked achievements  | ✓ | ✗ |
+| Notify about unlocked achievements  | ✓ | ✗ |
+
 ### Other
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
+| Automatic port forwarding (UPnP) | ✓ | ✓ |
 | Support for "Rehost" button | ✓ | ✗ |
 | Flash FA window when game is full | ✓ | ✗ |
-
 
 ### Chat
 | Feature | Downlord's FAF Client | Original Client |
