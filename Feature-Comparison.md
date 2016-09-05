@@ -9,7 +9,7 @@ Should you use my client? Decide for yourself:
 | Realtime-styling | ✓ | ✗ |
 | "Aero snap" | ✗ | ✓ |
 
-### General UI Functionalities
+### General UI Features
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
 | Log in  | ✓ | ✓ |
@@ -50,9 +50,9 @@ Should you use my client? Decide for yourself:
 |---------|:---------------------:|:---------------:|
 | Host game | ✗ | ✓ |
 | Join game | ✗ | ✓ |
-| Leader boards | ✗ | ✓ |
+| Leaderboards | ✗ | ✓ |
 
-### Custom games
+### Custom Games
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
 | Tile view | ✓ | ✓ |
@@ -72,7 +72,7 @@ Should you use my client? Decide for yourself:
 | Notification | ✓ | ✓ |
 | Statistics | ✓ | ✗ |
 
-### Map vault
+### Map Vault
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
 | Install map | ✓ | ✓ |
@@ -83,7 +83,7 @@ Should you use my client? Decide for yourself:
 | Smart search field | ✓ | ✗ |
 | Browse all maps | ✗ | ✓ |
 
-### Mod vault
+### Mod Vault
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
 | Install mod | ✓ | ✓ |
@@ -96,7 +96,7 @@ Should you use my client? Decide for yourself:
 | Sort | ✗ | ✓ |
 | Upload mod | ✗ | ✗ |
 
-### Leader boards
+### 1v1 Leaderboards
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
 | Search player | ✓ | ✓ |
