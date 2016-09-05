@@ -37,11 +37,11 @@ Should you use my client? Decide for yourself:
 |---------|:---------------------:|:---------------:|
 | Chat | ✓ | ✓ |
 | Channel topic | ✓ | ✓ |
+| Add friend | ✓ | ✓ |
+| Add foe | ✓ | ✓ |
 | Grouped user list | ✓ | ✗ |
 | Custom user colors | ✓ | ✗ |
 | Search text | ✓ | ✗ |
-| Add friend | ✓ | ✓ |
-| Add foe | ✓ | ✓ |
 | Close channels | ✓ | ✗ |
 | Advanced user filter | ✓ | ✗ |
 
