@@ -56,9 +56,9 @@ Should you use my client? Decide for yourself:
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
 | Tile view | ✓ | ✓ |
-| Table view | ✓ | ✗ |
 | Select mods | ✓ | ✓ |
 | Select map | ✓ | ✓ |
+| Table view | ✓ | ✗ |
 | Search map | ✓ | ✗ |
 | Random map | ✓ | ✗ |
 | Rating-out-of-bounds warning | ✓ | ✗ |
