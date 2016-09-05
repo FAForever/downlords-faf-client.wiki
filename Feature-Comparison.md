@@ -82,6 +82,7 @@ Should you use my client? Decide for yourself:
 | Upload map | ✓ | ✗ |
 | Smart search field | ✓ | ✗ |
 | Browse all maps | ✗ | ✓ |
+| Comment on map | ✗ | ✓ |
 
 ### Mod Vault
 | Feature | Downlord's FAF Client | Original Client |
@@ -95,6 +96,7 @@ Should you use my client? Decide for yourself:
 | Filter | ✗ | ✓ |
 | Sort | ✗ | ✓ |
 | Upload mod | ✗ | ✗ |
+| Comment on mod | ✗ | ✗ |
 
 ### 1v1 Leaderboards
 | Feature | Downlord's FAF Client | Original Client |
@@ -138,7 +140,7 @@ Should you use my client? Decide for yourself:
 | Multithreaded | ✓ | ✗ |
 | RAM usage (Min/Norm/Max) | 200/256/256 MiB | 90/130/400 MiB |
 | Disk space usage | 33 - 191 MiB | 70 MiB |
-| Download size (w/o runtime) | 11 - 66 MiB | 30 MiB |
+| Download size | 11 - 66 MiB | 30 MiB |
 | Works on Mac/Linux | ✓ | ✗ |
 | Good code quality | ✓ | ✗ |
 | Easy to get running (for developers) | ✓ | ✗ |
