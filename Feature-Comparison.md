@@ -124,8 +124,8 @@ Should you use my client? Decide for yourself:
 ### Replays
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
+| Local replays | ✓ | ✓ |
 | Live replays | ✗ | ✓ |
-| Local replays | ✗ | ✓ |
 | Search online replays | ✗ | ✓ |
 | Search local replays | ✗ | ✗ |
 | Advanced replay search | ✗ | ✗ |
