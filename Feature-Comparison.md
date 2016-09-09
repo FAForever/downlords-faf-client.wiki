@@ -35,7 +35,6 @@ Should you use my client? Decide for yourself:
 ### Chat
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
-| Chat | ✓ | ✓ |
 | Channel topic | ✓ | ✓ |
 | Add friend | ✓ | ✓ |
 | Add foe | ✓ | ✓ |
