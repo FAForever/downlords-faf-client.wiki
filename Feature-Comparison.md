@@ -6,7 +6,7 @@ Should you use my client? Decide for yourself:
 | Non-freezing UI | ✓ | ✗ |
 | Non-blocking UI (background tasks) | ✓ | ✗ |
 | Modern UI | ✓ | ✗ |
-| Realtime-styling | ✓ | ✗ |
+| Realtime-styling (for theme creators) | ✓ | ✗ |
 | "Aero snap" | ✗ | ✓ |
 
 ### General UI Features
