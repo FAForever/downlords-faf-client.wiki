@@ -68,8 +68,8 @@ Should you use my client? Decide for yourself:
 |---------|:---------------------:|:---------------:|
 | Select specific faction | ✓ | ✓ |
 | Random faction | ✓ | ✓ |
-| Random-but-not faction | ✓ | ✗ |
 | Notification | ✓ | ✓ |
+| "Selective random" | ✓ | ✗ |
 | Statistics | ✓ | ✗ |
 
 ### Map Vault
