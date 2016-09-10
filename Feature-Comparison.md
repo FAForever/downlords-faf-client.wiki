@@ -16,7 +16,7 @@ Should you choose my client over the original one? Decide for yourself:
 | Connection status (Public/Proxy/Blocked) | ✓ | ✗ |
 | Player statistics | ✓ | ✗ |
 | "Game full" notification | ✓ | ✗ |
-| Ready for internationalization (different languages) | ✓ | ✗ |
+| Ready for internationalization (multi-lingual) | ✓ | ✗ |
 | Create account | ✗ | ✓ |
 
 ### Achievements
