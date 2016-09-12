@@ -141,7 +141,8 @@ Should you choose my client over the original one? Decide for yourself:
 | RAM usage (Min/Norm/Max) | 200/256/256 MiB | 90/130/400 MiB |
 | Disk space usage | 33 - 191 MiB | 70 MiB |
 | Download size | 11 - 66 MiB | 30 MiB |
-| Works on Mac/Linux | ✓ | ✗ |
+| Works on Linux | ✓ | ✗ |
+| Works on Mac | ✗ | ✗ |
 | Good code quality | ✓ | ✗ |
 | Easy to get running (for developers) | ✓ | ✗ |
 | Uses the new FAF API | ✓ | ✗ |
