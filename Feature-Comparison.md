@@ -39,6 +39,9 @@ Should you choose my client over the original one? Decide for yourself:
 | Channel topic | ✓ | ✓ |
 | Add friend | ✓ | ✓ |
 | Add foe | ✓ | ✓ |
+| Search users | ✓ | ✓ |
+| Avatars | ✓ | ✓ |
+| Game status | ✓ | ✓ |
 | Grouped user list | ✓ | ✗ |
 | Custom user colors | ✓ | ✗ |
 | Search text | ✓ | ✗ |
