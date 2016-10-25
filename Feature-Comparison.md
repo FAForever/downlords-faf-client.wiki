@@ -17,6 +17,7 @@ Should you choose my client over the original one? Decide for yourself:
 | Player statistics | ✓ | ✗ |
 | "Game full" notification | ✓ | ✗ |
 | Ready for internationalization (multi-lingual) | ✓ | ✗ |
+| Highlight "News" on new news | ✓ | ✗ |
 | Create account | ✗ | ✓ |
 
 ### Achievements
@@ -138,8 +139,8 @@ Should you choose my client over the original one? Decide for yourself:
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
 | Programming language | Java | Python |
+| Automated tests | ✓ | ✓ |
 | Actively developed | ✓ | ✗ |
-| Automated tests | ✓ | ✗ |
 | Multithreaded | ✓ | ✗ |
 | RAM usage (Min/Norm/Max) | 200/256/256 MiB | 90/130/400 MiB |
 | Disk space usage | 33 - 191 MiB | 70 MiB |
