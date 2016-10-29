@@ -8,6 +8,7 @@ Should you choose my client over the original one? Decide for yourself:
 | Modern UI | ✓ | ✗ |
 | Realtime-styling (for theme creators) | ✓ | ✗ |
 | "Aero snap" | ✗ | ✓ |
+| **Score** | **4** | **1** |
 
 ### General UI Features
 | Feature | Downlord's FAF Client | Original Client |
@@ -19,6 +20,7 @@ Should you choose my client over the original one? Decide for yourself:
 | Ready for internationalization (multi-lingual) | ✓ | ✗ |
 | Highlight "News" on new news | ✓ | ✗ |
 | Create account | ✗ | ✓ |
+| **Score** | **6** | **2** |
 
 ### Achievements
 | Feature | Downlord's FAF Client | Original Client |
@@ -26,6 +28,7 @@ Should you choose my client over the original one? Decide for yourself:
 | Unlock achievements (implicitly supported) | (✓) | (✓) |
 | Display locked/unlocked achievements  | ✓ | ✗ |
 | Notify about unlocked achievements  | ✓ | ✗ |
+| **Score** | **3** | **1** |
 
 ### Other
 | Feature | Downlord's FAF Client | Original Client |
@@ -33,6 +36,7 @@ Should you choose my client over the original one? Decide for yourself:
 | Automatic port forwarding (UPnP) | ✓ | ✓ |
 | Support for "Rehost" button | ✓ | ✗ |
 | Flash FA window when game is full | ✓ | ✗ |
+| **Score** | **3** | **1** |
 
 ### Chat
 | Feature | Downlord's FAF Client | Original Client |
@@ -43,11 +47,14 @@ Should you choose my client over the original one? Decide for yourself:
 | Search users | ✓ | ✓ |
 | Avatars | ✓ | ✓ |
 | Game status | ✓ | ✓ |
+| Paste images | ✓ | ✗ |
 | Grouped user list | ✓ | ✗ |
 | Custom user colors | ✓ | ✗ |
 | Search text | ✓ | ✗ |
 | Close channels | ✓ | ✗ |
 | Advanced user filter | ✓ | ✗ |
+| Link preview | Broken | ✗ |
+| **Score** | **12** | **6** |
 
 ### Co-Op
 | Feature | Downlord's FAF Client | Original Client |
@@ -55,6 +62,7 @@ Should you choose my client over the original one? Decide for yourself:
 | Host game | ✗ | ✓ |
 | Join game | ✗ | ✓ |
 | Leaderboards | ✗ | ✓ |
+| **Score** | **0** | **3** |
 
 ### Custom Games
 | Feature | Downlord's FAF Client | Original Client |
@@ -66,6 +74,7 @@ Should you choose my client over the original one? Decide for yourself:
 | Search map | ✓ | ✗ |
 | Random map | ✓ | ✗ |
 | Rating-out-of-bounds warning | ✓ | ✗ |
+| **Score** | **7** | **3** |
 
 ### 1v1
 | Feature | Downlord's FAF Client | Original Client |
@@ -75,6 +84,7 @@ Should you choose my client over the original one? Decide for yourself:
 | Notification | ✓ | ✓ |
 | "Selective random" | ✓ | ✗ |
 | Statistics | ✓ | ✗ |
+| **Score** | **5** | **3** |
 
 ### Map Vault
 | Feature | Downlord's FAF Client | Original Client |
@@ -87,6 +97,7 @@ Should you choose my client over the original one? Decide for yourself:
 | Smart search field | ✓ | ✗ |
 | Browse all maps | ✗ | ✓ |
 | Comment on map | ✗ | ✓ |
+| **Score** | **6** | **4** |
 
 ### Mod Vault
 | Feature | Downlord's FAF Client | Original Client |
@@ -95,12 +106,13 @@ Should you choose my client over the original one? Decide for yourself:
 | Uninstall mod | ✓ | ✓ |
 | Search | ✓ | ✓ |
 | Smart search field | ✓ | ✗ |
+| Upload mod | ✓ | ✗ |
 | Manage UI mods | ✗ | ✓ |
 | Browse all mods | ✗ | ✓ |
 | Filter | ✗ | ✓ |
 | Sort | ✗ | ✓ |
-| Upload mod | ✗ | ✗ |
 | Comment on mod | ✗ | ✗ |
+| **Score** | **5** | **7** |
 
 ### 1v1 Leaderboards
 | Feature | Downlord's FAF Client | Original Client |
@@ -110,21 +122,25 @@ Should you choose my client over the original one? Decide for yourself:
 | Instant search | ✓ | ✗ |
 | Endless scroll | ✓ | ✗ |
 | Divisions | ✗ | ✗ |
+| **Score** | **4** | **1** |
 
 ### Tournaments
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
 | Tournaments | ✗ | ✗ |
+| **Score** | **0** | **0** |
 
 ### Galactic War
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
 | Galactic War | ✗ | ✗ |
+| **Score** | **0** | **0** |
 
 ### Live Streams
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
-| Live streams | ✗ | ✓ |
+| Live streams | ✗ | Broken |
+| **Score** | **0** | **0** |
 
 ### Replays
 | Feature | Downlord's FAF Client | Original Client |
@@ -134,6 +150,7 @@ Should you choose my client over the original one? Decide for yourself:
 | Search online replays | ✗ | ✓ |
 | Search local replays | ✗ | ✗ |
 | Advanced replay search | ✗ | ✗ |
+| **Score** | **1** | **3** |
 
 ### Technical Features
 | Feature | Downlord's FAF Client | Original Client |
@@ -145,10 +162,16 @@ Should you choose my client over the original one? Decide for yourself:
 | RAM usage (Min/Norm/Max) | 200/256/256 MiB | 90/130/400 MiB |
 | Disk space usage | 33 - 191 MiB | 70 MiB |
 | Download size | 11 - 66 MiB | 30 MiB |
-| Works on Linux | ✓ | ✗ |
-| Works on Mac | ✗ | ✗ |
 | Good code quality | ✓ | ✗ |
 | Easy to get running (for developers) | ✓ | ✗ |
 | Uses the new FAF API | ✓ | ✗ |
+| Works on Linux | ✗ | ✗ |
+| Works on Mac | ✗ | ✗ |
+| **Score** | **6** | **1** |
+
+### Total score
+| Feature | Downlord's FAF Client | Original Client |
+|---------|:---------------------:|:---------------:|
+| **Score** | **62** | **36** |
 
 If you feel that something is missing or out of date, let me know.
