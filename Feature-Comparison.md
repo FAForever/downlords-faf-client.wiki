@@ -51,7 +51,7 @@ Should you choose my client over the original one? Decide for yourself:
 | Grouped user list | ✓ | ✗ |
 | Custom user colors | ✓ | ✗ |
 | Search text | ✓ | ✗ |
-| Close channels | ✓ | ✗ |
+| Close #aeolus channel | ✓ | ✗ |
 | Advanced user filter | ✓ | ✗ |
 | Link preview | Broken | ✗ |
 | **Score** | **12** | **6** |
