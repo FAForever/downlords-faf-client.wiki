@@ -170,8 +170,8 @@ Should you choose my client over the original one? Decide for yourself:
 | **Score** | **6** | **1** |
 
 ### Total score
-|   | Downlord's FAF Client | Original Client |
-|---------|:---------------------:|:---------------:|
-| **Score** | **62** | **36** |
+| Downlord's FAF Client | Original Client |
+|:---------------------:|:---------------:|
+| **62** | **36** |
 
 If you feel that something is missing or out of date, let me know.
