@@ -29,7 +29,7 @@ While quick and dirty implementations may save time in the short run, they will 
 To be considered as "done", a feature must:
 * Have >80% test coverage (line & branch)
 * Be reviewed by another contributor
-* Be ready to be merged into `master`
+* Be ready to be merged into `develop`
 
 # Logging
 * Always use SLF4J logger (copy from existing classes)
