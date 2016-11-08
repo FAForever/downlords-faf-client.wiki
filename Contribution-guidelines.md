@@ -13,6 +13,8 @@ Developers spend about 25% writing code, but 75% reading it. Writing readable co
 ## Avoid JavaDoc and comments
 Yes, I said *avoid* them. Despite what is commonly thought, [comments are bad practice](https://sourcemaking.com/refactoring/smells/comments). See [examples here](https://gist.github.com/micheljung/9c9800b44b6d587ffbf47b0c5b55adf5).
 
+But know when to ignore this rule.
+
 ## Choose quality over quantity
 While quick and dirty implementations may save time in the short run, they will cost more in the long run.
 * "Quick and dirty" is almost never an option, there is only "clean and solid"
