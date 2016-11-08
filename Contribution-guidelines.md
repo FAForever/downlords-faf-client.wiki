@@ -29,7 +29,7 @@ While quick and dirty implementations may save time in the short run, they will 
 
 ## Definition of done (DOD)
 To be considered as "done", a feature must:
-* Have >80% test coverage (line & branch)
+* Approach 100% test coverage (line & branch)
 * Be reviewed by another contributor
 * Be ready to be merged into `develop`
 
