@@ -6,9 +6,10 @@ Should you choose my client over the original one? Decide for yourself:
 | Non-freezing UI | ✓ | ✗ |
 | Non-blocking UI (background tasks) | ✓ | ✗ |
 | Modern UI | ✓ | ✗ |
+| Supports High DPI | ✓ | ✗ |
 | Realtime-styling (for theme creators) | ✓ | ✗ |
 | "Aero snap" | ✗ | ✓ |
-| **Score** | **4** | **1** |
+| **Score** | **5** | **1** |
 
 ### General UI Features
 | Feature | Downlord's FAF Client | Original Client |
@@ -172,6 +173,6 @@ Should you choose my client over the original one? Decide for yourself:
 ### Total score
 | Downlord's FAF Client | Original Client |
 |:---------------------:|:---------------:|
-| **62** | **36** |
+| **63** | **36** |
 
 If you feel that something is missing or out of date, let me know.
