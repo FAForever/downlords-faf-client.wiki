@@ -55,7 +55,8 @@ Should you choose my client over the original one? Decide for yourself:
 | Close #aeolus channel | ✓ | ✗ |
 | Advanced user filter | ✓ | ✗ |
 | Link preview | Broken | ✗ |
-| **Score** | **12** | **6** |
+| Page/upload image | ✓ | ✗ |
+| **Score** | **13** | **6** |
 
 ### Co-Op
 | Feature | Downlord's FAF Client | Original Client |
@@ -163,16 +164,17 @@ Should you choose my client over the original one? Decide for yourself:
 | RAM usage (Min/Norm/Max) | 200/256/256 MiB | 90/130/400 MiB |
 | Disk space usage | 33 - 191 MiB | 70 MiB |
 | Download size | 11 - 66 MiB | 30 MiB |
-| Good code quality | ✓ | ✗ |
+| Decent code quality | ✓ | ✗ |
 | Easy to get running (for developers) | ✓ | ✗ |
 | Uses the new FAF API | ✓ | ✗ |
+| Decent logging | ✓ | ✗ |
 | Works on Linux | ✗ | ✗ |
 | Works on Mac | ✗ | ✗ |
-| **Score** | **6** | **1** |
+| **Score** | **7** | **1** |
 
 ### Total score
 | Downlord's FAF Client | Original Client |
 |:---------------------:|:---------------:|
-| **63** | **36** |
+| **64** | **3/** |
 
 If you feel that something is missing or out of date, let me know.
