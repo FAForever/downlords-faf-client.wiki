@@ -38,6 +38,7 @@ To be considered as "done", a feature must:
 * Never use `System.out`
 * Put interesting information in front, additional information at the end
 * Put values either in single quotes or after colons. Example: `User '{}' sent message: {}`
+* Always log exceptions if they aren't rethrown.
 
 | Log level     | When to use   | When **not** to use | Example |
 | ------------- | ------------- | ------------------- | ----------------- |
