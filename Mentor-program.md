@@ -28,7 +28,7 @@ Videos for the future:
 * Writing unit tests with JUnit and Mockito
 * Lombok
 
-Videos to watch:
+Other videos you might want to watch:
 * Writing unit tests with [JUnit](https://www.youtube.com/watch?v=xHk9yGZ1z3k) and [Mockito](https://www.youtube.com/watch?v=ShO_Z64sGwI)
 * [Lombok](https://projectlombok.org/)
 
