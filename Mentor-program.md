@@ -26,7 +26,7 @@ Videos for the future/Others to watch:
  * Member visibility
  * Variable names
 * Writing unit tests with [JUnit](https://www.youtube.com/watch?v=xHk9yGZ1z3k) and [Mockito](https://www.youtube.com/watch?v=ShO_Z64sGwI)
-*[Lombok](https://projectlombok.org/)
+* [Lombok](https://projectlombok.org/)
 
 # Next steps
 
