@@ -4,8 +4,10 @@ The language level used is Java 8. We always use newest syntax and API.
 ## Spring Framework
 The application is based on the Spring Framework, this primarily includes:
 * Configuration using @Configuration (creating objects (services etc.))
-* Dependency injection using @Resource (accessing objects (services etc.))
+* Dependency injection using @Inject for injection into the constructor(accessing objects (services etc.))
 * Caching using @Cacheable
+
+_See the [docs](http://docs.spring.io/spring/docs/5.0.0.M4/spring-framework-reference/htmlsingle/)_
 
 ## JavaFX 8
 As an UI framework, we use JavaFX 8. Due to lack of quality and compatibility, we do *not* use ControlsFX.
