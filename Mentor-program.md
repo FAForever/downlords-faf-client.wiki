@@ -39,3 +39,5 @@ Other videos you might want to watch:
 Have a look at https://github.com/micheljung/downlords-faf-client/wiki/Application-Design and say hello in the Slack channel!
 
 Get your self informed about the technologies used in the client, there are YouTube videos out there for all of them.
+
+Join our FAFS [Discord Server](https://discord.gg/NRntC9).
