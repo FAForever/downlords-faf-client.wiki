@@ -32,6 +32,7 @@ Other videos you might want to watch:
 * Writing unit tests with [JUnit](https://www.youtube.com/watch?v=xHk9yGZ1z3k) and [Mockito](https://www.youtube.com/watch?v=ShO_Z64sGwI)
 * [Lombok](https://projectlombok.org/)
 * [Java FX](https://www.youtube.com/watch?v=FLkOX4Eez6o)
+* [FXML Files](https://www.youtube.com/watch?v=K7BOH-Ll8_g)
 
 # Next steps
 
