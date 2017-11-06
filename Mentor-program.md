@@ -33,6 +33,7 @@ Other videos you might want to watch:
 * [Lombok](https://projectlombok.org/)
 * [Java FX](https://www.youtube.com/watch?v=FLkOX4Eez6o)
 * [FXML Files](https://www.youtube.com/watch?v=K7BOH-Ll8_g)
+* [How FAF works](https://www.youtube.com/watch?v=lUUDdL05QAA)
 
 # Next steps
 
