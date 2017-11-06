@@ -14,4 +14,5 @@ There's still a bit a package mess, especially the package `com.faforever.client
 
 # Get the basic architecture explained
 
-[See the video](https://www.youtube.com/watch?v=lUUDdL05QAA)
+You are new to faf? Get a quick explanation how faf works!
+[See the video...](https://www.youtube.com/watch?v=lUUDdL05QAA)
