@@ -2,7 +2,7 @@ Hi and thank you for your interest in my project/mentoring :-) Since I got a lot
 
 # Communication
 
-We use [Slack](https://slack.com/) for communication, please set up an account if you don't already have one, and join this channel by registering [here](https://salty-fjord-26094.herokuapp.com)
+We use [Slack](https://slack.com/) for communication, please set up an account if you don't already have one, and join this channel by asking a FAF moderator.
 (If that doesn't work you can send me an email to info@micheljung.ch and I will invite you)
 
 # Code Repository & Issue Tracker
@@ -20,7 +20,7 @@ Check out my [YouTube playlist](https://www.youtube.com/watch?v=utfdOCpNEkQ&list
 Videos for the future:
 * How to use [SceneBuilder](http://gluonhq.com/open-source/scene-builder/) from IntelliJ (including CSS and i18n)
 * How to create a feature branch in IntelliJ
-* Spring Framework
+* [Spring Framework](https://spring.io/)
 * Internationalization
 * Coding style
  * Member visibility
@@ -34,6 +34,7 @@ Other videos you might want to watch:
 * [Java FX](https://www.youtube.com/watch?v=FLkOX4Eez6o)
 * [FXML Files](https://www.youtube.com/watch?v=K7BOH-Ll8_g)
 * [How FAF works](https://www.youtube.com/watch?v=lUUDdL05QAA)
+* [What is Internationalization](https://www.youtube.com/watch?v=0j74jcxSunY)
 
 # Next steps
 
