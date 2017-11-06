@@ -1,5 +1,5 @@
 ## Java 8
-The language level used is Java 8. We always use newest syntax and API.
+The language level used is Java 8. We always use newest syntax and API. See [lambda function](http://tutorials.jenkov.com/java/lambda-expressions.html) and [method references](https://www.codementor.io/eh3rrera/using-java-8-method-reference-du10866vx)
 
 ## Spring Framework
 The application is based on the Spring Framework, this primarily includes:
