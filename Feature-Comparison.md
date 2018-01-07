@@ -17,11 +17,11 @@ Should you choose my client over the original one? Decide for yourself:
 | Log in  | ✓ | ✓ |
 | Connection status (Public/Proxy/Blocked) | ✓ | ✗ |
 | Player statistics | ✓ | ✗ |
-| "Game full" notification | ✓ | ✗ |
+| "Game full" notification | ✓ | ✓ |
 | Ready for internationalization (multi-lingual) | ✓ | ✗ |
 | Highlight "News" on new news | ✓ | ✗ |
-| Create account | ✗ | ✓ |
-| **Score** | **6** | **2** |
+| Create account | ✓ | ✓ |
+| **Score** | **6** | **3** |
 
 ### Achievements
 | Feature | Downlord's FAF Client | Original Client |
@@ -36,8 +36,8 @@ Should you choose my client over the original one? Decide for yourself:
 |---------|:---------------------:|:---------------:|
 | Automatic port forwarding (UPnP) | ✓ | ✓ |
 | Support for "Rehost" button | ✓ | ✗ |
-| Flash FA window when game is full | ✓ | ✗ |
-| **Score** | **3** | **1** |
+| Flash FA window when game is full | ✓ | ✓ |
+| **Score** | **3** | **2** |
 
 ### Chat
 | Feature | Downlord's FAF Client | Original Client |
@@ -61,10 +61,10 @@ Should you choose my client over the original one? Decide for yourself:
 ### Co-Op
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
-| Host game | ✗ | ✓ |
-| Join game | ✗ | ✓ |
-| Leaderboards | ✗ | ✓ |
-| **Score** | **0** | **3** |
+| Host game | ✓ | ✓ |
+| Join game | ✓ | ✓ |
+| Leaderboards | ✗ | (✓) |
+| **Score** | **2** | **3** |
 
 ### Custom Games
 | Feature | Downlord's FAF Client | Original Client |
@@ -97,9 +97,9 @@ Should you choose my client over the original one? Decide for yourself:
 | Map "showroom" | ✓ | ✗ |
 | Upload map | ✓ | ✗ |
 | Smart search field | ✓ | ✗ |
-| Browse all maps | ✗ | ✓ |
-| Comment on map | ✗ | ✓ |
-| **Score** | **6** | **4** |
+| Browse all maps | ✓ | ✓ |
+| Comment on map | ✓ | ✓ |
+| **Score** | **8** | **4** |
 
 ### Mod Vault
 | Feature | Downlord's FAF Client | Original Client |
@@ -110,11 +110,11 @@ Should you choose my client over the original one? Decide for yourself:
 | Smart search field | ✓ | ✗ |
 | Upload mod | ✓ | ✗ |
 | Manage UI mods | ✗ | ✓ |
-| Browse all mods | ✗ | ✓ |
-| Filter | ✗ | ✓ |
-| Sort | ✗ | ✓ |
-| Comment on mod | ✗ | ✗ |
-| **Score** | **5** | **7** |
+| Browse all mods | ✓ | ✓ |
+| Filter | ✓ | ✓ |
+| Sort | ✓ | ✓ |
+| Comment on mod | ✓ | ✗ |
+| **Score** | **9** | **7** |
 
 ### 1v1 Leaderboards
 | Feature | Downlord's FAF Client | Original Client |
@@ -148,11 +148,11 @@ Should you choose my client over the original one? Decide for yourself:
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
 | Local replays | ✓ | ✓ |
-| Live replays | ✗ | ✓ |
-| Search online replays | ✗ | ✓ |
-| Search local replays | ✗ | ✗ |
-| Advanced replay search | ✗ | ✗ |
-| **Score** | **1** | **3** |
+| Live replays | ✓ | ✓ |
+| Search online replays | ✓ | ✓ |
+| Search local replays | ✓ | ✗ |
+| Advanced replay search | ✓ | ✗ |
+| **Score** | **5** | **3** |
 
 ### Technical Features
 | Feature | Downlord's FAF Client | Original Client |
@@ -168,13 +168,13 @@ Should you choose my client over the original one? Decide for yourself:
 | Easy to get running (for developers) | ✓ | ✗ |
 | Uses the new FAF API | ✓ | ✗ |
 | Decent logging | ✓ | ✗ |
-| Works on Linux | ✗ | ✗ |
+| Works on Linux | ✗ | (✓) |
 | Works on Mac | ✗ | ✗ |
-| **Score** | **7** | **1** |
+| **Score** | **7** | **2** |
 
 ### Total score
 | Downlord's FAF Client | Original Client |
 |:---------------------:|:---------------:|
-| **64** | **37** |
+| **77** | **39** |
 
 If you feel that something is missing or out of date, let me know.
