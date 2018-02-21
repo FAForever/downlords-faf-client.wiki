@@ -7,9 +7,10 @@ Should you choose my client over the original one? Decide for yourself:
 | Non-blocking UI (background tasks) | ✓ | ✗ |
 | Modern UI | ✓ | ✗ |
 | Supports High DPI | ✓ | ✗ |
+| Doesn't crash when losing connection to server during game | ✓ | ✗ |
 | Realtime-styling (for theme creators) | ✓ | ✗ |
 | "Aero snap" | ✗ | ✓ |
-| **Score** | **5** | **1** |
+| **Score** | **6** | **1** |
 
 ### General UI Features
 | Feature | Downlord's FAF Client | Original Client |
