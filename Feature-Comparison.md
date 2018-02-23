@@ -6,28 +6,35 @@ Should you choose my client over the original one? Decide for yourself:
 | Non-freezing UI | ✓ | ✗ |
 | Non-blocking UI (background tasks) | ✓ | ✗ |
 | Modern UI | ✓ | ✗ |
-| Supports High DPI | ✓ | ✗ |
+| Supports High DPI | ✓ | ✓ |
 | Doesn't crash when losing connection to server during game | ✓ | ✗ |
 | Realtime-styling (for theme creators) | ✓ | ✗ |
 | "Aero snap" | ✗ | ✓ |
-| **Score** | **6** | **1** |
+| **Score** | **6** | **2** |
 
-### General UI Features
+### General Features
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
-| Log in  | ✓ | ✓ |
+| News| ✓ | ✓ |
+| Chat | ✓ | ✓ |
+| Play Game | ✓ | ✓ |
+| Vault | ✓ | ✓ |
+| Leaderboards | ✓ | ✓ |
+| "Game full" notification | ✓ | ✓ |
+| Unit database | ✓ | ✗ (doesn't work) |
+| Achievements | ✓ | ✗ |
 | Connection status (Public/Proxy/Blocked) | ✓ | ✗ |
 | Player statistics | ✓ | ✗ |
-| "Game full" notification | ✓ | ✓ |
 | Ready for internationalization (multi-lingual) | ✓ | ✗ |
-| Highlight "News" on new news | ✓ | ✗ |
-| Create account | ✓ | ✓ |
-| **Score** | **6** | **3** |
+| Auto-refreshing and highlighting "News" | ✓ | ✗ |
+| Tutorials | ✗ (useless) | ✗ |
+| Tournaments | ✗ (useless) | ✗ |
+| **Score** | **12** | **6** |
 
 ### Achievements
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
-| Unlock achievements (implicitly supported) | (✓) | (✓) |
+| Unlocking achievements (implicitly supported) | ✓ | ✓ |
 | Display locked/unlocked achievements  | ✓ | ✗ |
 | Notify about unlocked achievements  | ✓ | ✗ |
 | **Score** | **3** | **1** |
@@ -35,9 +42,10 @@ Should you choose my client over the original one? Decide for yourself:
 ### Other
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
-| Automatic port forwarding (UPnP) | ✓ | ✓ |
-| Support for "Rehost" button | ✓ | ✗ |
-| Flash FA window when game is full | ✓ | ✓ |
+| Support for "Rehost" button | ✓ | ✓ |
+| Flash FA window when game is full | ✓ | ✗ |
+| Bring FA window to front when game starts | ✓ | ✗ |
+| Automatic port forwarding (UPnP) | ✗ (broken) | ✓ |
 | **Score** | **3** | **2** |
 
 ### Chat
@@ -52,11 +60,11 @@ Should you choose my client over the original one? Decide for yourself:
 | Paste images | ✓ | ✗ |
 | Grouped user list | ✓ | ✗ |
 | Custom user colors | ✓ | ✗ |
-| Search text | ✓ | ✗ |
+| Search in chat history | ✓ | ✗ |
 | Close #aeolus channel | ✓ | ✗ |
 | Advanced user filter | ✓ | ✗ |
-| Link preview | Broken | ✗ |
-| Page/upload image | ✓ | ✗ |
+| Paste/upload image | ✓ | ✗ |
+| Link preview | ✗ | ✗ |
 | **Score** | **13** | **6** |
 
 ### Co-Op
@@ -64,7 +72,7 @@ Should you choose my client over the original one? Decide for yourself:
 |---------|:---------------------:|:---------------:|
 | Host game | ✓ | ✓ |
 | Join game | ✓ | ✓ |
-| Leaderboards | ✗ | (✓) |
+| Leaderboards | ✗ (broken) | ✓ |
 | **Score** | **2** | **3** |
 
 ### Custom Games
@@ -85,22 +93,24 @@ Should you choose my client over the original one? Decide for yourself:
 | Select specific faction | ✓ | ✓ |
 | Random faction | ✓ | ✓ |
 | Notification | ✓ | ✓ |
-| "Selective random" | ✓ | ✗ |
-| Statistics | ✓ | ✗ |
-| **Score** | **5** | **3** |
+| "Selective random" | ✓ | ✓ |
+| Player data | ✓ | ✗ |
+| Rating distribution | ✓ | ✗ |
+| **Score** | **6** | **4** |
 
 ### Map Vault
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
 | Install map | ✓ | ✓ |
 | Search map | ✓ | ✓ |
+| Browse all maps | ✓ | ✓ |
+| Map ratings/reviews | ✓ | ✗ |
+| Rate/review map | ✓ | ✗ |
 | Uninstall map | ✓ | ✗ |
 | Map "showroom" | ✓ | ✗ |
 | Upload map | ✓ | ✗ |
-| Smart search field | ✓ | ✗ |
-| Browse all maps | ✓ | ✓ |
-| Comment on map | ✓ | ✓ |
-| **Score** | **8** | **4** |
+| Advanced map search | ✓ | ✗ |
+| **Score** | **9** | **3** |
 
 ### Mod Vault
 | Feature | Downlord's FAF Client | Original Client |
@@ -108,14 +118,15 @@ Should you choose my client over the original one? Decide for yourself:
 | Install mod | ✓ | ✓ |
 | Uninstall mod | ✓ | ✓ |
 | Search | ✓ | ✓ |
-| Smart search field | ✓ | ✗ |
-| Upload mod | ✓ | ✗ |
-| Manage UI mods | ✗ | ✓ |
-| Browse all mods | ✓ | ✓ |
 | Filter | ✓ | ✓ |
 | Sort | ✓ | ✓ |
-| Comment on mod | ✓ | ✗ |
-| **Score** | **9** | **7** |
+| Browse all mods | ✓ | ✗ |
+| Advanced mod search | ✓ | ✗ |
+| Upload mod | ✓ | ✗ |
+| Map ratings/reviews | ✓ | ✗ |
+| Rate/review map | ✓ | ✗ |
+| Manage UI mods | ✗ | ✓ |
+| **Score** | **10** | **6** |
 
 ### 1v1 Leaderboards
 | Feature | Downlord's FAF Client | Original Client |
@@ -142,7 +153,7 @@ Should you choose my client over the original one? Decide for yourself:
 ### Live Streams
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
-| Live streams | ✗ | Broken |
+| Live streams | ✗ | ✗ |
 | **Score** | **0** | **0** |
 
 ### Replays
@@ -151,31 +162,33 @@ Should you choose my client over the original one? Decide for yourself:
 | Local replays | ✓ | ✓ |
 | Live replays | ✓ | ✓ |
 | Search online replays | ✓ | ✓ |
-| Search local replays | ✓ | ✗ |
 | Advanced replay search | ✓ | ✗ |
-| **Score** | **5** | **3** |
+| Replay ratings/reviews | ✓ | ✗ |
+| Rate/review replay | ✓ | ✗ |
+| Search local replays | ✗ | ✗ |
+| **Score** | **6** | **3** |
 
 ### Technical Features
 | Feature | Downlord's FAF Client | Original Client |
 |---------|:---------------------:|:---------------:|
 | Programming language | Java | Python |
 | Automated tests | ✓ | ✓ |
-| Actively developed | ✓ | ✗ |
+| Actively developed | ✓ | ✓ |
 | Multithreaded | ✓ | ✗ |
-| RAM usage (Min/Norm/Max) | 200/256/256 MiB | 90/130/400 MiB |
+| RAM usage (Min/Norm/Max) | 200/300/550 MiB | 90/130/400 MiB |
 | Disk space usage | 33 - 191 MiB | 70 MiB |
 | Download size | 11 - 66 MiB | 30 MiB |
 | Decent code quality | ✓ | ✗ |
 | Easy to get running (for developers) | ✓ | ✗ |
 | Uses the new FAF API | ✓ | ✗ |
 | Decent logging | ✓ | ✗ |
-| Works on Linux | ✗ | (✓) |
+| Works on Linux | ✓ | ✓ |
 | Works on Mac | ✗ | ✗ |
 | **Score** | **7** | **2** |
 
 ### Total score
 | Downlord's FAF Client | Original Client |
 |:---------------------:|:---------------:|
-| **77** | **39** |
+| **88** | **42** |
 
 If you feel that something is missing or out of date, let me know.
