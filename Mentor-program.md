@@ -43,3 +43,5 @@ Have a look at https://github.com/micheljung/downlords-faf-client/wiki/Applicati
 Get your self informed about the technologies used in the client, there are YouTube videos out there for all of them.
 
 Join FAF's [Discord Server](https://discord.gg/NRntC9).
+
+Have a look at the [FAF-Wiki Developer Introduction](https://wiki.faforever.com/index.php?title=Introduction_to_development).
