@@ -164,9 +164,8 @@ Should you choose my client over the original one? Decide for yourself:
 | Search online replays | ✓ | ✓ |
 | Advanced replay search | ✓ | ✗ |
 | Replay ratings/reviews | ✓ | ✗ |
-| Rate/review replay | ✓ | ✗ |
 | Search local replays | ✗ | ✗ |
-| **Score** | **6** | **3** |
+| **Score** | **5** | **3** |
 
 ### Technical Features
 | Feature | Downlord's FAF Client | Original Client |
