@@ -17,6 +17,6 @@ There's still a bit a package mess, especially the package `com.faforever.client
 You are new to FAF? Get a quick explanation how FAF works!
 [See the video...](https://www.youtube.com/watch?v=lUUDdL05QAA)
 
-#Application design in a paper
+# Application design in a paper
 
-*[paper](https://github.com/FAForever/downlords-faf-client/files/1997740/FAF.Architecture.pdf)
+[paper](https://github.com/FAForever/downlords-faf-client/files/1997740/FAF.Architecture.pdf)
