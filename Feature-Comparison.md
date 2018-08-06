@@ -183,11 +183,11 @@ Should you choose my client over the original one? Decide for yourself:
 | Decent logging | ✓ | ✗ |
 | Works on Linux | ✓ | ✓ |
 | Works on Mac | ✗ | ✗ |
-| **Score** | **7** | **2** |
+| **Score** | **8** | **3** |
 
 ### Total score
 | Downlord's FAF Client | Original Client |
 |:---------------------:|:---------------:|
-| **87** | **42** |
+| **90** | **44** |
 
 If you feel that something is missing or out of date, let me know.
