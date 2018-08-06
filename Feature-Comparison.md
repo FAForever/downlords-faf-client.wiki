@@ -21,7 +21,7 @@ Should you choose my client over the original one? Decide for yourself:
 | Vault | ✓ | ✓ |
 | Leaderboards | ✓ | ✓ |
 | "Game full" notification | ✓ | ✓ |
-| Unit database | ✓ | ✗ (doesn't work) |
+| Unit database | ✓ | ✓ |
 | Achievements | ✓ | ✗ |
 | Connection status (Public/Proxy/Blocked) | ✓ | ✗ |
 | Player statistics | ✓ | ✗ |
@@ -29,7 +29,7 @@ Should you choose my client over the original one? Decide for yourself:
 | Auto-refreshing and highlighting "News" | ✓ | ✗ |
 | Tutorials | ✗ (useless) | ✗ |
 | Tournaments | ✗ (useless) | ✗ |
-| **Score** | **12** | **6** |
+| **Score** | **12** | **7** |
 
 ### Achievements
 | Feature | Downlord's FAF Client | Original Client |
