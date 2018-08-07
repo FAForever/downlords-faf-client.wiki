@@ -27,8 +27,8 @@ Should you choose my client over the original one? Decide for yourself:
 | Player statistics | ✓ | ✗ |
 | Ready for internationalization (multi-lingual) | ✓ | ✗ |
 | Auto-refreshing and highlighting "News" | ✓ | ✗ |
-| Tutorials | ✗ (useless) | ✗ |
-| Tournaments | ✗ (useless) | ✗ |
+| Tutorials | ✗ | ✗ (useless) |
+| Tournaments | ✗ | ✗ (useless) |
 | **Score** | **12** | **7** |
 
 ### Achievements
