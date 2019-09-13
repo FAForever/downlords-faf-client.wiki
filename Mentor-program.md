@@ -2,8 +2,8 @@ Hi and thank you for your interest in my project/mentoring :-) Since I got a lot
 
 # Communication
 
-We use [Slack](https://slack.com/) for communication, please set up an account if you don't already have one, and join this channel by asking a FAF moderator.
-(If that doesn't work you can send emails to alexander.von.trostorff@gmail.com or info@micheljung.ch and we will invite you)
+We use Zulip for communication, please set up an account if you don't already have one, and join this channel by asking a FAF moderator.
+(If that doesn't work you can send emails to alexander.von.trostorff@gmail.com and we will invite you)
 
 # Code Repository & Issue Tracker
 
@@ -11,7 +11,7 @@ We use Github as code repository as well as issue tracker, so you need to have a
 
 # IDE to use
 
-I used to be an Eclipse fan for years, but then I learned how much better IntelliJ is. If you want to contribute, you'll have to use/learn [IntelliJ](https://www.jetbrains.com/idea/download/#section=windows) as well - I promise it's worth the switch! (I'll help with that, too). Pay attention for some features you need the ultimate edition, but it can be run on community edition with some adjustments as well(we will show you how or you can watch the video linked in the read me, ultimate is free for students).
+I used to be an Eclipse fan for years, but then I learned how much better IntelliJ is. If you want to contribute, you should learn to use/learn [IntelliJ](https://www.jetbrains.com/idea/download/#section=windows) as well - I promise it's worth the switch! (I'll help with that, too). Pay attention for some features you need the ultimate edition, but it can be run on community edition with some adjustments as well(we will show you how or you can watch the video linked in the read me, ultimate is free for students).
 
 # Getting started
 
