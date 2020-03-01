@@ -26,6 +26,7 @@ Other videos you might want to watch:
 * [How FAF works](https://www.youtube.com/watch?v=lUUDdL05QAA)
 * [What is Internationalization](https://www.youtube.com/watch?v=0j74jcxSunY)
 * [Spring framework](https://www.youtube.com/watch?v=0j74jcxSunY) and [Dependency Injection](https://www.youtube.com/watch?v=kNWwEVJLe48)
+* [Gradle](https://www.youtube.com/watch?v=vxKN2VSqTMg)
 
 # Next steps
 
