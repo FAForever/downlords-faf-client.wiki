@@ -5,7 +5,7 @@
 # Connection overview
 
 [![Overview of FAF connections](http://i.imgur.com/LVeLvf9.png)](http://i.imgur.com/LVeLvf9.png)
-This image is a little outdated, there is now a seperate programm called ice adpater that is started from the client and that handles all the connectivity stuff that the client used to do.
+This image is a little outdated, there is now a seperate programm called ice adpater that is started from the client and that handles all the p2p connectivity stuff that the client used to do.
 # Java packages
 
 Packages are divided  [by feature, not layer](http://www.javapractices.com/topic/TopicAction.do?Id=205)
