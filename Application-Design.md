@@ -19,4 +19,4 @@ You are new to FAF? Get a quick explanation how FAF works!
 
 # Application design in a paper
 
-[See the paper](https://github.com/FAForever/downlords-faf-client/files/1997740/FAF.Architecture.pdf)
+[See the paper](https://github.com/FAForever/downlords-faf-client/files/1997740/FAF.Architecture.pdf) Be aware this might also be a little outdated.
