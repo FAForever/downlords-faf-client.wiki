@@ -1,5 +1,5 @@
 ## Java 11
-The language level used is Java 11. We always use newest syntax and API. See [lambda functions](http://tutorials.jenkov.com/java/lambda-expressions.html) and [method references](https://www.codementor.io/eh3rrera/using-java-8-method-reference-du10866vx).
+The language level used is Java 11. We always use newest syntax and API. See [lambda functions](http://tutorials.jenkov.com/java/lambda-expressions.html) and [method references](https://www.codementor.io/eh3rrera/using-java-8-method-reference-du10866vx). Also the [stream API](https://winterbe.com/posts/2014/07/31/java8-stream-tutorial-examples/) is commonly used.
 
 ## Spring Framework
 The application is based on the Spring Framework, this primarily includes:
