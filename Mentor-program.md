@@ -34,6 +34,6 @@ Have a look at https://github.com/micheljung/downlords-faf-client/wiki/Applicati
 
 Get your self informed about the technologies used in the client, there are YouTube videos out there for all of them.
 
-Join FAF's [Discord Server](https://discord.gg/NRntC9). We do often to pair-programming there. We normally make appointments on slack in the #pair-programming channel.
+Join FAF's [Discord Server](https://discord.gg/eNfgrdq). We do often to pair-programming there. We normally make appointments on slack in the #pair-programming channel.
 
 Have a look at the [FAF-Wiki Developer Introduction](https://wiki.faforever.com/index.php?title=Introduction_to_development).
