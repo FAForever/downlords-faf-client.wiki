@@ -10,7 +10,7 @@ compatibilityVersion=1
 themeVersion=1
 needsRestart=false
 ```
-The values are pretty self explainatory. At the moment only displayName and needsRestart are acctually used. You still need the other values. Make also sure the versions are whole numbers.
+The values are pretty self explainatory. At the moment only displayName and needsRestart are actually used. You still need the other values. Make also sure the versions are whole numbers.
 
 ## Selecting a theme
 After restarting the client and putting the theme folder in the C:\ProgramData\FAForever\themes directory, a user should be able to select the theme in a dropdown in the settings. If selected style changes are immediately loaded. Tho changes on images and fxml files might only take effect after a restart.
