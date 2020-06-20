@@ -23,7 +23,7 @@ You can change the following.
 If a file is not in you theme the client will use the default ones as a fallback. So try to only provide files you really changed. This increases compatibility with future versions. All this files from src/main/resources/theme in the client can be overwritten with your own.
 
 ## CSS
-Java FX uses CSS to style the application. Be aware that it uses special properties, that can be found in the java fx documentation. You probably want to make changes to the style.css file found in src/main/resources/theme . You can eiter provide that very file or better provide the style_extension.css and overwrite values from style.css there. The later version  increases compatibility with future versions.
+Java FX uses CSS to style the application. Be aware that it uses special properties, that can be found in the java fx [documentation](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/doc-files/cssref.html). You probably want to make changes to the style.css file found in src/main/resources/theme . You can eiter provide that very file or better provide the style_extension.css and overwrite values from style.css there. The later version increases compatibility with future versions.
 
 ## Images
 Are in images/* just provide your own. 
