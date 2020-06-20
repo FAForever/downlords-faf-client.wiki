@@ -33,3 +33,6 @@ Try to avoid changing fxml files. This might make your theme fragile. Rather try
 
 # Example
 [Here](https://github.com/FAForever/downlords-faf-client/files/4808615/Alex.zip) is a simple theme that sets accent color to green.
+
+# Development
+You should probbaly have a look at the original files. And here a little tip: The client refreshes the stylesheets on the fly if you change them. ![Hotreload](https://user-images.githubusercontent.com/19996713/85212411-b0048d80-b352-11ea-8a0f-71846316f420.gif)
