@@ -8,4 +8,5 @@
 Fixes #[issue number]
 ```
 This allows GitHub to auto close the issue when a Pull Request is merged into develop.
+
 4. Make a Pull Request. And what for it to be merged. Make sure it links to the issue.
