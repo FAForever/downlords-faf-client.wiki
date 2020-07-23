@@ -31,7 +31,7 @@ Are in `images/*` just provide your own.
 Try to avoid changing fxml files. This might make your theme fragile. Rather try to give certain items styleclasses. We are happy to accept Pull Requests that simply add styleclasses. You can then style them in the css. Although if you want major changes to layout that is a valid strategy. The fxml files still need to fit on their Controllers though. That would be something for an advanced theme.
 
 # Example
-[Here](https://github.com/FAForever/downlords-faf-client/files/4808615/Alex.zip) is a simple theme that sets accent color to green.
+[Here](https://github.com/FAForever/downlords-faf-client/files/4967300/Alex.zip) is a simple theme that sets accent color to green.
 
 # Development
 You should probably have a look at the original files. And here a little tip: The client refreshes the stylesheets on the fly if you change them. ![Hotreload](https://user-images.githubusercontent.com/19996713/85212411-b0048d80-b352-11ea-8a0f-71846316f420.gif)
