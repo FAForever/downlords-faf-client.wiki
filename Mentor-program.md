@@ -37,3 +37,5 @@ Get your self informed about the technologies used in the client, there are YouT
 Join FAF's [Discord Server](https://discord.gg/eNfgrdq). We do often to pair-programming there. We normally make appointments on Zulip in the #pair-programming channel.
 
 Have a look at the [FAF-Wiki Developer Introduction](https://wiki.faforever.com/index.php?title=Introduction_to_development).
+
+Ask us on the [forum](https://forum.faforever.com/topic/10/contributing-to-downlord-s-faf-client).
