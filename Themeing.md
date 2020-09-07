@@ -21,7 +21,7 @@ You can change the following.
 1. FXML files (they are similar to HMTL) that define the layout
 If a file is not in your theme the client will use the default ones as a fallback. So try to only provide files you really changed. This increases compatibility with future versions. All this files from `src/main/resources/theme` in the client can be overwritten with your own.
 
-[That's](https://github.com/FAForever/downlords-faf-client/tree/develop/src/main/resources/theme) where you can files that can be overwritten.
+[That's](https://github.com/FAForever/downlords-faf-client/tree/develop/src/main/resources/theme) where you can find files that can be overwritten.
 
 ## CSS
 Java FX uses CSS to style the application. Be aware that it uses special properties, that can be found in the java fx [documentation](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/doc-files/cssref.html). You probably want to make changes to the `style.css` file found in `src/main/resources/theme`. You can either provide that very file or better provide the `style_extension.css` and overwrite values from `style.css` there. The later version increases compatibility with future versions.
