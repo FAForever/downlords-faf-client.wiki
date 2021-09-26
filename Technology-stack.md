@@ -15,14 +15,17 @@ UIs are defined in FXML files. To edit them with a GUI based setup, [get SceneBu
 
 ## Mapstruct
 To convert data transfer objects from the server we use mapstruct which auto generates code to convert fields between objects
-[MapStruct](https://mapstruct.org/documentation/stable/reference/html/)
+
+_See the [docs](https://mapstruct.org/documentation/stable/reference/html/)
 
 ## Reactor
 Communications with the api and server utilize the Reactor API which is a non-blocking based API framework
-[Reactor](https://projectreactor.io/docs/core/release/reference/)
+
+_See the [docs](https://projectreactor.io/docs/core/release/reference/)
 
 ## FAF Java Commons
 For general code that is not necessarily client specific we have a separate repository that this development is done in so it can be used by other repos
+
 [Faf Java Commons](https://github.com/FAForever/faf-java-commons) 
 
 ## Gradle
@@ -34,6 +37,7 @@ For unit testing, JUnit 5 is used. Hamcrest is used for assertions, for mocking 
 ## IDE
 For development most of the client maintainers utilize Intellij IDEA
 The Community Version can be used for all development on the client
+
 [get Intellij IDEA](https://www.jetbrains.com/idea/)
 
 ## SLF4J with Logback
