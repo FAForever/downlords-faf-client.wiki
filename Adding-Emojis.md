@@ -40,6 +40,10 @@
    Paste the encoding content to `base64SvgContent` field.
    Come up with your shortcode for the emoticon. If possible it is better to wrap in the colons `:`. It is allowed to 
    have several shortcodes. The main condition is that they must be unique, otherwise an error will appear.
+
+   Done! 
+
+   ![image](https://user-images.githubusercontent.com/38242291/145441676-537e1766-81fb-4040-8e4d-1b3403b58108.png)
     
     If you take a proprietary emoticon, then you must paste new group indicating the site where you got it from.
     ```json
