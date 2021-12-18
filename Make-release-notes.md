@@ -1,1 +1,1 @@
-See [here](https://jsfiddle.net/saem3817/). This is a website with which we turn milestones into release notes.
+After the github release is made use the github release notes generator. See /github/release.yml for details
