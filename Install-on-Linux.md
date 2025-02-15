@@ -1,5 +1,3 @@
 # How to run on Linux
-The client is a Java fx application that can run on almost any device and operating system. In the following guide you can find guidance on how to install...
-See this [guide](https://wiki.faforever.com/en/FAQ/Client-Setup). Especially 4.1 and 5 are good to read.
 
-[Here](https://www.youtube.com/watch?v=Rv3ZXA4FNFk) is a video that shows how to.
+Please see this [guide](https://wiki.faforever.com/en/Play/Linux-Install) for instructions on how to install FAF on Linux. Alternatively, a youtube [guide](https://www.youtube.com/watch?v=4Wm-yZpV_q8) is available. 
